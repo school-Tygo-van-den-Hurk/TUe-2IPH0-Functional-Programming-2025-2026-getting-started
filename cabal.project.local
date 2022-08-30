@@ -1,0 +1,3 @@
+ignore-project: False
+test-show-details: direct
+tests: True
