@@ -1,7 +1,7 @@
 ---
 title: Assignment -1: Getting Started
-author: Huub de Beer <h.t.d.beer@tue.nl>
-updated: 2022-08-30
+author: Lars van den Haak <l.b.v.d.haak@tue.nl> & Huub de Beer <h.t.d.beer@tue.nl>
+updated: 2023-09-04
 ---
 
 # Assignment -1: Getting Started
