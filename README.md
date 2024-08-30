@@ -1,7 +1,7 @@
 ---
 title: Assignment -1: Getting Started
 author: Lars van den Haak <l.b.v.d.haak@tue.nl> & Huub de Beer <h.t.d.beer@tue.nl>
-updated: 2023-09-04
+updated: 2024-08-30
 ---
 
 # Assignment -1: Getting Started
@@ -27,7 +27,7 @@ test your code, build your project, and run your application.
     - the [Visual Studio Code](https://code.visualstudio.com/) editor (VSCode) 
 
     when you followed the tutorial [Set Up Your Haskell Environment for
-    2IPH0]](https://gitlab.tue.nl/study-material-2iph0/haskell-study-guide-2iph0-2022-2023-q1/-/blob/master/setup_your_Haskell_environment.md).
+    2IPH0](https://gitlab.tue.nl/study-material-2iph0/haskell-study-guide-2iph0-2024-2025/-/blob/main/setup_your_Haskell_environment.md).
 
 2.  If you did not do so before, clone this Gitlab repository. Open a
     command prompt and run the following commands:
@@ -41,6 +41,8 @@ test your code, build your project, and run your application.
     If the `git@…` URL does not work, try the https variant
     `https://gitlab.tue.nl/study-material-2iph0/gettingstarted.git`
     instead.
+
+    **Note**: Do not clone your repositories to a cloud managed folder (e.g. OneDrive), this will cause problems with the Haskell build tool.
 
 3.  Start VSCode. If this is the first time you start VSCode, you will see the
     *Welcome screen*:
@@ -136,7 +138,7 @@ test your code, build your project, and run your application.
 
 10. If the test succeeds, make a screenshot of VSCode that shows your solution
     (3), name, and student ID in the editor (2) and the passing test in the
-    terminal (1). Upload this screenshot to [Assignment -1 on Canvas](#).
+    terminal (1). Upload this screenshot to Assignment -1 on Canvas.
 
     For example, for me, this looks like:
 
