@@ -42,7 +42,7 @@ test your code, build your project, and run your application.
     `https://gitlab.tue.nl/study-material-2iph0/gettingstarted.git`
     instead.
 
-    **Note**: Do not clone your repositories to a cloud managed folder (e.g. OneDrive), this will cause problems with the Haskell build tool.
+   **Note**: Do not clone your repositories into a cloud-managed folder (e.g. OneDrive), a folder structure that contains spaces (' ') or is too long (>128 characters). This will cause problems with the Haskell build tool, especially on Windows machines. I.e. do not do something like 'C:/OneDrive/Documents/Courses/Bachelor/Computer Science/Year 2/Additional/Long/Folder/Structure/That/Does/Not/Make/Sense/gettingstarted'.
 
 3.  Start VSCode. If this is the first time you start VSCode, you will see the
     *Welcome screen*:
