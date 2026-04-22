@@ -1,7 +1,7 @@
 {-|
    Module: Hello
    Description: Obligatory "hello world" program in Haskell
-   Copyright: "YOUR NAME (YOUR STUDENT ID)"
+   Copyright: "Tygo van den Hurk (1705709)"
 
    This is a simple Haskell test file with the obligatory "hello world" program in it. Use this file to check if your Haskell environment is up and running.
 -}
@@ -16,5 +16,4 @@ module Hello (sayHelloTo) where
 -- "Hello, World!"
 sayHelloTo    ::  String -- ^ The subject to greet
               ->  String -- ^ The greeting
-sayHelloTo s  =   s
-
+sayHelloTo s  =   "Hello, " ++ s ++ "!"
